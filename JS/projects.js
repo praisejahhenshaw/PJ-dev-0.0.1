@@ -50,10 +50,10 @@ function recentsCards(){
             
 document.getElementById("project-projects-cont").innerHTML=recentCont;
 
-Cards("Trip verse","ASSETS/tripverse.png","upcoming","Explore new horizons");
-Cards("Shadow King","ASSETS/shadowking.png","upcoming","A story worth reading");
-Cards("Style Vibe","ASSETS/stylevibe.png","upcoming","Modern fashion store");
-Cards("Mind Hub","ASSETS/mindhub.png","upcoming","Ideas worth reading");
+Cards("Upcoming","ASSETS/tripverse.png","#","Explore new horizons","no");
+Cards("Upcoming","ASSETS/shadowking.png","#","A story worth reading","no");
+Cards("Upcoming","ASSETS/stylevibe.png","","Modern fashion store","no");
+Cards("Upcoming","ASSETS/mindhub.png","#","Ideas worth reading","no");
 EmptyCards();
 EmptyCards();
 EmptyCards();
@@ -75,7 +75,10 @@ function websitesCards(){
             
 document.getElementById("project-projects-cont").innerHTML=recentCont;
 
-EmptyCards();
+Cards("Upcoming","ASSETS/tripverse.png","#","Explore new horizons","no");
+Cards("Upcoming","ASSETS/shadowking.png","#","A story worth reading","no");
+Cards("Upcoming","ASSETS/stylevibe.png","","Modern fashion store","no");
+Cards("Upcoming","ASSETS/mindhub.png","#","Ideas worth reading","no");
 EmptyCards();
 EmptyCards();
 EmptyCards();
@@ -97,6 +100,7 @@ function gamesCards(){
             
 document.getElementById("project-projects-cont").innerHTML=recentCont;
 
+EmptyCards();
 EmptyCards();
 EmptyCards();
 EmptyCards();
@@ -124,6 +128,8 @@ EmptyCards();
 EmptyCards();
 EmptyCards();
 EmptyCards();
+EmptyCards();
+EmptyCards();
 };
 
 
@@ -142,6 +148,9 @@ function othersCards(){
             
 document.getElementById("project-projects-cont").innerHTML=recentCont;
 
+EmptyCards();
+EmptyCards();
+EmptyCards();
 EmptyCards();
 EmptyCards();
 EmptyCards();
