@@ -2,10 +2,6 @@
 
 //============= INJECTIONS ================
 
-function readMoreContent() {
-    const readMoreCont = document.getElementById("read-more-content");
-    readMoreCont.innerHTML = readMoreText;
-}
 
 
 //============= FUNCTIONS ================
