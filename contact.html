@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PJ dev portfolio</title>
+    <link rel="stylesheet" href="CSS/contacts.css" type="text/css" />
+<script src="JS/contacts.js" type="text/javascript" defer></script>
+</head>
+<body>
+    <div>
+            <button id="cancel" onclick="goback()">back</button>
+        </div>
+    <section id="contacts-form">
+        <h1 id="contacts-headtxt">My <span id="pj">Contact</span></h1>
+        <p id="contacts-txt">Have a project, question or opportunity? i'd love to hear from you.</p>
+        
+        <form id="req-form" action="https://formsubmit.co/praisejahhenshaw@gmail.com" method="POST">
+            
+            <input type="hidden" name="_PJ_DEV_" value="new client Request('Contact')">
+
+            
+            <label for="fname">Fullname:</label>
+            <br>
+            <input type="text" name="_FULL_NAME_" id="fname" placeholder=" Your full name...." required/>
+                <br />
+                <br />
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" name="_EMAIL_ADDRESS_" id="y-email" placeholder=" Your email...." required/>
+                <br />
+                 <br />
+            <label for="select-req">Request:</label>
+            <br>
+            <select name="_REQUEST_" id="req-selection" required>
+                <option value="selection">Select your Request</option>
+                <option value="servA">Website Design & Developments</option>
+                <option value="servB">Games & Interactive Web Apps</option>
+                <option value="servC">Web Apps Solution</option>
+                <option value="servD">UI/UX Designs</option>
+                <option value="servE">Website Maintainance & Support</option>
+                <option value="servF">Other Request</option>
+            </select>
+                <br />
+                <br />
+            <label for="massage">Massage:</label>
+            <br>
+            <textarea name="_MASSAGE_" id="massage" rows="8" cols="40" placeholder=" massage...." required></textarea>
+                <br />
+                <br />
+            <input type="submit" name="submit-req" id="req-submit"/>
+        </form>
+    </section>
+    
+    
+    <div id="contact-logo-cont">
+        <img src="ASSETS/PJ-dev-image.png" alt="" id="contact-logo-img"/>
+    </div>
+    
+    
+    <section id="contacts-contact">
+        <h6>Prefer to:</h6>
+        <a href="tel:+2347060500609" class="contact-box">
+            <svg class="contact-boximg" viewBox="0 0 24 24">
+      <path d="M7 3H4a2 2 0 0 0-2 2c0 9.4 7.6 17 17 17a2 2 0 0 0 2-2v-3l-5-2-2 3a14 14 0 0 1-7-7l3-2z"/>
+    </svg>
+            <span class="contact-box-txt">Call me</span>
+            <svg class="icon-arrow-right" viewBox="0 0 24 24">
+                <path d="M4 12h16M13 5l7 7-7 7"/>
+            </svg>
+        </a>
+        
+        <a href="https://wa.me/2347060500609" target="_blank" class="contact-box">
+            <svg class="contact-boximg" viewBox="0 0 24 24">
+      <path d="M20.5 11.5a8.5 8.5 0 0 1-12.7 7.4L3 20l1.2-4.5A8.5 8.5 0 1 1 20.5 11.5z"/>
+      <path d="M8 7.5c.5 3.5 3 6 6.5 7l1.5-1.5 2 1c-.2 1.8-1.5 2.8-3.2 2.5-4.5-1-7.8-4.5-8.5-8-.2-1.5.8-2.5 2.2-2.5z"/>
+    </svg>
+            <span class="contact-box-txt">WhatsApp me</span>
+            <svg class="icon-arrow-right" viewBox="0 0 24 24">
+                <path d="M4 12h16M13 5l7 7-7 7"/>
+            </svg>
+        </a>
+        
+        <a href="mailto:praisejahhenshaw@gmail.com" class="contact-box">
+            <svg class="contact-boximg" viewBox="0 0 24 24">
+      <rect x="2" y="4" width="20" height="16" rx="2"/>
+      <path d="m3 6 9 7 9-7"/>
+    </svg>
+            <span class="contact-box-txt">Email me</span>
+            <svg class="icon-arrow-right" viewBox="0 0 24 24">
+                <path d="M4 12h16M13 5l7 7-7 7"/>
+            </svg>
+        </a>
+    </section>
+    
+    <footer>
+        <h6>My social links</h6>
+        <div id="contacts-link-box">
+<a href="#">
+<img src="ASSETS/GitHub-logo.png" alt="" class="contacts-social-links" />
+</a>
+<a href="#">
+<img src="ASSETS/Instagram-logo.png" alt="" class="contacts-social-links" />
+</a>
+<a href="#">
+<img src="ASSETS/Facebook-logo.png" alt="" class="contacts-social-links" />
+</a>
+<a href="#">
+<img src="ASSETS/LinkedIn-logo.png" alt="" class="contacts-social-links" />
+</a>
+<a href="#">
+<img src="ASSETS/WhatsApp-logo.png" alt="" class="contacts-social-links" />
+</a>
+    </footer>
+</body>
+</html>

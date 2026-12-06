@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PJ dev portfolio</title>
+        <link rel="stylesheet" href="CSS/request.css" type="text/css"/>
+        <script src="JS/request.js" type="text/javascript" defer></script>
+    </head>
+    <body>
+        <div>
+            <button id="cancel" onclick="goback()">back</button>
+        </div>
+        <img src="ASSETS/PJ-dev-image.png" id="req-img" alt="" />
+        <h1 id="req-headtxt">Your <span class="pj">Request</span></h1>
+        
+        
+        <form id="req-form" action="https://formsubmit.co/praisejahhenshaw@gmail.com" method="POST">
+            
+            <input type="hidden" name="_PJ_DEV_" value="new client request!('Service')">
+            
+            <label for="req">Service Requested:</label>
+            <div name="_SERVICE_REQUEST_" id="service-req"></div>
+                <br />
+                <br />
+            <label for="fname">Fullname:</label>
+            <br>
+            <input type="text" name="_FULL_NAME_" id="fname" placeholder=" Your full name...." required/>
+                <br />
+                <br />
+            <label for="email">Email:</label>
+            <br>
+            <input type="email" name="_EMAIL_ADDRESS_" id="y-email" placeholder=" Your email...." required/>
+                <br />
+                 <br />
+            <label for="massage">Massage:</label>
+            <br>
+            <textarea name="MASSAGE" id="massage" rows="8" cols="40" placeholder=" massage...."></textarea>
+                <br />
+                <br />
+            <input type="submit" name="submit-req" id="req-submit" placeholder="Send Request" />
+        </form>
+    </body>
+</html>
