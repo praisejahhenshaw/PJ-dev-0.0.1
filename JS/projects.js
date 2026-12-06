@@ -14,7 +14,7 @@ function Cards(name,imageSrc,link,details){
 
 function EmptyCards(){
     const cardOpenA =`<div class="Projects-card">`
-    const noPost = `</h3 id=no-post-cards>No post yet</h3>`
+    const noPost = `<h3 id=no-post-cards>No post yet</h3>`
     const cardOpenB =`<div class="Projects-card-details">`
     const cardOpenC =`<div class="Projects-card-nameA">`
     const cardOpenD =`</div>`
