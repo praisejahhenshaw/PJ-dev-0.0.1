@@ -13,7 +13,7 @@ const sectionNavBtnA = `
             <a  href="about.html" class="navbtnA">About</a>
             <a  href="expertise.html" class="navbtnA">Expertise</a>
             <a  href="projects.html" class="navbtnA">Projects</a>
-            <a  href="Services.html" class="navbtnA">Services</a>
+            <a  href="services.html" class="navbtnA">Services</a>
         </nav>`
 
 const sectionNavBtnB = `
