@@ -40,10 +40,10 @@ function recentsCards(){
             
 document.getElementById("project-projects-cont").innerHTML=recentCont;
 
-Cards("shadowman","ASSETS/test1.png","the shadow","its all about gaming, you got me right?");
-Cards("ShadowRun","ASSETS/test1.png","the shadow","its all about gaming, you got me right?");
-Cards("ShadowRun","ASSETS/test1.png","the shadow","its all about gaming, you got me right?");
-Cards("ShadowRun","ASSETS/test1.png","the shadow","its all about gaming, you got me right?");
+Cards("Trip verse","ASSETS/tripverse.png","upcoming","Explore new horizons");
+Cards("Shadow King","ASSETS/shadowking.png","upcoming","A story worth reading");
+Cards("Style Vibe","ASSETS/stylevibe.png","upcoming","Modern fashion store");
+Cards("Mind Hub","ASSETS/mindhub.png","upcoming","Ideas worth reading");
 EmptyCards();
 EmptyCards();
 EmptyCards();
