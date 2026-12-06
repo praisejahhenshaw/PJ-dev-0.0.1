@@ -1,0 +1,1067 @@
+
+#expertise{
+    margin-top: 70px;
+}
+
+/*=============== HEAD SECTION===============*/
+
+#expertise-headcont{
+    margin: 10px;
+}
+#expertise-headimg-cont{
+    height: 220px;
+    width: 220px;
+    margin-left: 40px;
+    border-radius: 130px;
+    background-color: darkblue;
+    box-shadow: 2px 2px 6px cyan;
+    
+    animation: exp-head-cont-animation 20s linear 5s infinite alternate;
+}
+@keyframes exp-head-cont-animation{
+    0%{
+        background-color: blue;
+    }
+    25%{
+        background-color: cyan;
+    }
+    50%{
+        background-color: darkblue;
+    }
+    75%{
+        background-color: lightcyan;
+    }
+    100%{
+        background-color: transparent;
+        box-shadow: 8px 8px 70px cyan;
+    }
+}
+#expertise-headimg{
+    height: 150px;
+    width: 150px;
+    margin: 35px;
+    border-radius: 20px;
+    
+    animation: exp-head-img-animation 3s linear  normal;
+}
+@keyframes exp-head-img-animation{
+    from{
+        height: 0px;
+        width: 0px;
+        margin: 100px;
+    }
+    to{
+        
+    }
+}
+#expertise-headtxt{
+    font-weight: bold;
+}
+#my-expA{
+    font-size: 40px;
+    text-align: center;
+    text-shadow: 1px 1px 3px cyan;
+    color: lightcyan;
+}
+#expert{
+    color: blue;
+}
+#my-expB{
+    font-size: 15px;
+    text-align: center;
+}
+
+/*=============== BODY SECTION===============*/
+
+#expertise-bodycont{
+    padding: 1px;
+}
+#expertise-cardcont{
+    padding: 1px;
+}
+.expertise-cardcont{
+    display: flex;
+}
+#expertise-bodyimg{
+    height: 100px;
+    width: 150px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    
+    animation: exp-body-img-animation 5s linear infinite alternate;
+}
+@keyframes exp-body-img-animation{
+    from{
+        margin-left: 160px;
+    }
+    to{
+        margin-right: 10px;
+    }
+}
+
+/*-------- cards ---------*/
+.expertise-cards{
+    height: 80px;
+    width: 150px;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    margin: 10px;
+    padding: 4px;
+    background-color: darkblue;
+}
+.expertise-cardimg{
+    height: 30px;
+    width: 30px;
+    border-radius: 5px;
+    margin-left: 27px;
+}
+.expertise-cardtxt{
+    text-align: center;
+}
+.exptxt-head{
+    font-size: 16px;
+}
+.exptxt-main{
+    font-size: 11px;
+}
+
+/*=============== FOOTER SECTION===============*/
+
+#expertise-footercont{
+    margin-bottom: 70px;
+}
+
+/*------ levels container -------*/
+#expertise-level-cont{
+    display: none;
+    height: 555px;
+    width: 222px;
+    background-color: darkblue;
+    border: 3px solid cyan;
+    border-radius: 20px;
+    padding: 10px;
+    
+    z-index: 2000;
+    top: 5px;
+    position: fixed;
+    
+   animation: exp-level-cont-animation 2s ease-out  normal;
+}
+@keyframes exp-level-cont-animation{
+    from{
+        transform: translate(-200px);
+    }
+    to{
+        transform: translate(2px);
+    }
+} 
+
+/*------- footer buttons -------*/
+#exp-level-closebtn{
+    height: 14px;
+    width: 48px;
+    text-align: center;
+    border-radius: 20px;
+    float: right;
+    padding-bottom: 4px;
+    background-color: cyan;
+    color: red;
+    font-weight: bolder;
+}
+#expertise-footerbtn-cont{
+    margin: 15px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    height: 120px;
+    width: auto;
+}
+.expertise-footerbtn{
+    width: 150px;
+    height: 20px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 13px;
+    padding: 3px;
+    margin-left: 5px;  
+    text-decoration: none;
+}
+.expertise-footerbtn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#exp-to-projects{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 17px;
+    height: 30px;
+    padding: 5px;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    margin-left: 10px;
+    text-decoration: none;
+    width: 100px;
+}
+#exp-to-projects:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+
+/*--------- levels --------*/
+#level-content-cont{
+    margin-top: 40px;
+    margin-left: 5px;
+}
+#exp-level-subhead{
+    text-align: center;
+    margin-bottom: 15px;
+}
+.exp-level{
+    display: flex;
+    display: block;
+    height: 10px;
+    margin-bottom: 20px;
+}
+.exp-level-txt{
+    margin-right: 10px;
+    color: lightcyan;
+    font-size: 14px;
+}
+.exp-level-line-cont{
+    height: 6px;
+    width: 130px;
+    border-radius: 5px;
+    box-shadow: 1px 1px 3px cyan;
+    float: right;
+    margin-top: 6px;
+}
+.exp-level-line{
+    height: 6px;
+    border-radius: 5px;
+    background-color: cyan;
+}
+
+/*--------- levels animation ---------*/
+#LINE-A{
+    width: 115px;
+    
+    animation: levelLINE-A 5s ease-out normal;
+}
+@keyframes levelLINE-A{
+    from{
+        width: 0px;
+    }
+    to{
+        
+    }
+}
+#LINE-B{
+    width: 95px;
+    
+    animation: levelLINE-B 5s ease-out  normal;
+}
+@keyframes levelLINE-B{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 95px;
+    }
+} 
+#LINE-C{
+    width: 65px;
+    
+    animation: levelLINE-C 5s ease-out  normal;
+}
+@keyframes levelLINE-C{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 65px;
+    }
+} 
+#LINE-D{
+    width: 45px;
+    
+    animation: levelLINE-D 5s ease-out  normal;
+}
+@keyframes levelLINE-D{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 45px;
+    }
+} 
+#LINE-E{
+    width: 80px;
+    
+    animation: levelLINE-E 5s ease-out  normal;
+}
+@keyframes levelLINE-E{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 80px;
+    }
+} 
+#LINE-F{
+    width: 30px;
+    
+    animation: levelLINE-F 5s ease-out  normal;
+}
+@keyframes levelLINE-F{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 30px;
+    }
+} 
+#LINE-G{
+    width: 120px;
+    
+    animation: levelLINE-G 5s ease-out  normal;
+}
+@keyframes levelLINE-G{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 120px;
+    }
+} 
+
+
+
+
+/*=========================================
+            TABLET MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+
+
+#expertise{
+    margin-top: 120px;
+}
+
+/*=============== HEAD SECTION===============*/
+
+#expertise-headcont{
+    margin: 30px;
+}
+#expertise-headimg-cont{
+    height: 220px;
+    width: 220px;
+    margin-left: 40%;
+    border-radius: 130px;
+    background-color: darkblue;
+    box-shadow: 2px 2px 6px cyan;
+    
+    animation: exp-head-cont-animation 20s linear 5s infinite alternate;
+}
+@keyframes exp-head-cont-animation{
+    0%{
+        background-color: blue;
+    }
+    25%{
+        background-color: cyan;
+    }
+    50%{
+        background-color: darkblue;
+    }
+    75%{
+        background-color: lightcyan;
+    }
+    100%{
+        background-color: transparent;
+        box-shadow: 8px 8px 70px cyan;
+    }
+}
+#expertise-headimg{
+    height: 150px;
+    width: 150px;
+    margin: 35px;
+    border-radius: 20px;
+    
+    animation: exp-head-img-animation 3s linear  normal;
+}
+@keyframes exp-head-img-animation{
+    from{
+        height: 0px;
+        width: 0px;
+        margin: 100px;
+    }
+    to{
+        
+    }
+}
+#expertise-headtxt{
+    font-weight: bold;
+}
+#my-expA{
+    font-size: 55px;
+    text-align: center;
+    text-shadow: 1px 1px 3px cyan;
+    color: lightcyan;
+}
+#expert{
+    color: blue;
+}
+#my-expB{
+    font-size: 25px;
+    text-align: center;
+}
+
+/*=============== BODY SECTION===============*/
+
+#expertise-bodycont{
+    padding: 5px;
+    margin-left: 10%;
+}
+#expertise-cardcont{
+    padding: 5px;
+}
+.expertise-cardcont{
+    display: flex;
+}
+#expertise-bodyimg{
+    height: 100px;
+    width: 150px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    
+    animation: exp-body-img-animation 5s linear infinite alternate;
+}
+@keyframes exp-body-img-animation{
+    from{
+        margin-left: 160px;
+    }
+    to{
+        margin-right: 10px;
+    }
+}
+
+/*-------- cards ---------*/
+.expertise-cards{
+    height: 130px;
+    width: 250px;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    margin: 20px;
+    padding: 8px;
+    background-color: darkblue;
+}
+.expertise-cardimg{
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    margin: 10px;
+    margin-left: 39%;
+}
+.expertise-cardtxt{
+    text-align: center;
+}
+.exptxt-head{
+    font-size: 25px;
+}
+.exptxt-main{
+    font-size: 16px;
+}
+
+/*=============== FOOTER SECTION===============*/
+
+#expertise-footercont{
+    margin-bottom: 70px;
+}
+
+#expertise-level-cont{
+    display: none;
+    height: 800px;
+    width: 500px;
+    background-color: darkblue;
+    border: 5px solid cyan;
+    border-radius: 50px;
+    padding: 30px;
+    
+    z-index: 2000;
+    top: 20px;
+    position: fixed;
+    
+   animation: exp-level-cont-animation 2s ease-out  normal;
+}
+@keyframes exp-level-cont-animation{
+    from{
+        transform: translate(-500px);
+    }
+    to{
+        transform: translate(2px);
+    }
+} 
+
+
+/*------- footer buttons -------*/
+#exp-level-closebtn{
+    height: 14px;
+    width: 48px;
+    text-align: center;
+    border-radius: 20px;
+    float: right;
+    padding-bottom: 4px;
+    background-color: cyan;
+    color: red;
+    font-weight: bolder;
+}
+#expertise-footerbtn-cont{
+    margin: 15px;
+    padding: 10px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    height: 220px;
+    width: auto;
+}
+.expertise-footerbtn{
+    width: 250px;
+    height: 35px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 20px;
+    font-size: 18px;
+    padding: 3px;
+    margin-left: 15%;  
+    text-decoration: none;
+}
+.expertise-footerbtn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#exp-to-projects{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 23px;
+    height: 40px;
+    padding: 5px;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    margin-left: 20%;
+    text-decoration: none;
+    width: 120px;
+}
+#exp-to-projects:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+
+/*--------- levels --------*/
+#level-content-cont{
+    margin-top: 40px;
+    margin-left: 5px;
+}
+#exp-level-subhead{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+.exp-level{
+    display: flex;
+    display: block;
+    height: 25px;
+    margin-bottom: 30px;
+}
+.exp-level-txt{
+    color: lightcyan;
+    font-size: 20px;
+}
+.exp-level-line-cont{
+    height: 15px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 3px cyan;
+    float: right;
+    margin-top: 2px;
+    margin-right: 35px;
+}
+.exp-level-line{
+    height: 15px;
+    border-radius: 10px;
+    background-color: cyan;
+}
+
+/*--------- levels animation ---------*/
+#LINE-A{
+    width: 270px;
+    
+    animation: levelLINE-A 5s ease-out normal;
+}
+@keyframes levelLINE-A{
+    from{
+        width: 0px;
+    }
+    to{
+        
+    }
+}
+#LINE-B{
+    width: 220px;
+    
+    animation: levelLINE-B 5s ease-out  normal;
+}
+@keyframes levelLINE-B{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 220px;
+    }
+} 
+#LINE-C{
+    width: 160px;
+    
+    animation: levelLINE-C 5s ease-out  normal;
+}
+@keyframes levelLINE-C{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 160px;
+    }
+} 
+#LINE-D{
+    width: 110px;
+    
+    animation: levelLINE-D 5s ease-out  normal;
+}
+@keyframes levelLINE-D{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 110px;
+    }
+} 
+#LINE-E{
+    width: 190px;
+    
+    animation: levelLINE-E 5s ease-out  normal;
+}
+@keyframes levelLINE-E{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 190px;
+    }
+} 
+#LINE-F{
+    width: 90px;
+    
+    animation: levelLINE-F 5s ease-out  normal;
+}
+@keyframes levelLINE-F{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 90px;
+    }
+} 
+#LINE-G{
+    width: 280px;
+    
+    animation: levelLINE-G 5s ease-out  normal;
+}
+@keyframes levelLINE-G{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 280px;
+    }
+}
+
+
+
+}
+
+
+
+
+/*=========================================
+            LAPTOPS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+
+    #expertise{
+    margin-top: 140px;
+}
+
+/*=============== HEAD SECTION===============*/
+
+#expertise-headcont{
+    margin: 5px;
+}
+#expertise-headimg-cont{
+    height: 400px;
+    width: 400px;
+    margin-right: 320px;
+    margin-top: 300px;
+    border-radius: 200px;
+    background-color: darkblue;
+    box-shadow: 2px 2px 6px cyan;
+    float: right;
+    
+    animation: exp-head-cont-animation 20s linear 5s infinite alternate;
+}
+@keyframes exp-head-cont-animation{
+    0%{
+        background-color: blue;
+    }
+    25%{
+        background-color: cyan;
+    }
+    50%{
+        background-color: darkblue;
+    }
+    75%{
+        background-color: lightcyan;
+    }
+    100%{
+        background-color: transparent;
+        box-shadow: 40px 40px 80px cyan;
+    }
+}
+#expertise-headimg{
+    height: 350px;
+    width: 350px;
+    margin: 15px;
+    border-radius: 20px;
+    
+    animation: exp-head-img-animation 3s linear  normal;
+}
+@keyframes exp-head-img-animation{
+    from{
+        height: 0px;
+        width: 0px;
+        margin: 100px;
+    }
+    to{
+        
+    }
+}
+#expertise-headtxt{
+    font-weight: bold;
+    text-align: left;
+    margin-left: 250px;
+    width: 40%;
+}
+#my-expA{
+    font-size: 65px;
+    text-shadow: 1px 1px 3px cyan;
+    color: lightcyan;
+    text-align: left;
+}
+#expert{
+    color: blue;
+}
+#my-expB{
+    font-size: 25px;
+    text-align: left;
+    margin-left: 70px;
+    border-left: 6px solid blue;
+    padding-left: 7px;
+}
+
+/*=============== BODY SECTION===============*/
+
+#expertise-bodycont{
+    padding: 20px;
+    background-color: #00008bcb;
+    width: 700px;
+    border: 4px solid cyan;
+    border-radius: 30px;
+    margin: 50px;
+
+}
+#expertise-cardcont{
+    padding: 1px;
+}
+.expertise-cardcont{
+    display: flex;
+}
+#expertise-bodyimg{
+    height: 100px;
+    width: 150px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    
+    animation: exp-body-img-animation 5s linear infinite alternate;
+}
+@keyframes exp-body-img-animation{
+    from{
+        margin-left: 400px;
+    }
+    to{
+        margin-right: 10px;
+    }
+}
+
+/*-------- cards ---------*/
+.expertise-cards{
+    height: 120px;
+    width: 250px;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    margin: 40px;
+    padding: 6px;
+    background-color: darkblue;
+}
+.expertise-cardimg{
+    height: 60px;
+    width: 60px;
+    border-radius: 15px;
+    margin-left: 50px;
+}
+.expertise-cardtxt{
+    text-align: center;
+}
+.exptxt-head{
+    font-size: 25px;
+    font-weight: bolder;
+}
+.exptxt-main{
+    font-size: 18px;
+}
+
+/*=============== FOOTER SECTION===============*/
+
+#expertise-footercont{
+    margin-bottom: 100px;
+}
+
+/*------ levels container -------*/
+#expertise-level-cont{
+    display: none;
+    height: 800px;
+    width: 500px;
+    background-color: darkblue;
+    border: 5px solid cyan;
+    border-radius: 50px;
+    padding: 30px;
+    
+    z-index: 2000;
+    top: 20px;
+    position: fixed;
+    
+   animation: exp-level-cont-animation 2s ease-out  normal;
+}
+@keyframes exp-level-cont-animation{
+    from{
+        transform: translate(-500px);
+    }
+    to{
+        transform: translate(2px);
+    }
+} 
+
+/*------- footer buttons -------*/
+#exp-level-closebtn{
+    height: 17px;
+    width: 55px;
+    text-align: center;
+    border-radius: 20px;
+    float: right;
+    padding-bottom: 8px;
+    background-color: cyan;
+    color: red;
+    font-weight: bolder;
+    font-size: large;
+}
+#expertise-footerbtn-cont{
+    margin: 30px;
+    padding-left: 500px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    height: 300px;
+    width: 1800px;
+}
+.expertise-footerbtn{
+    width: auto;
+    height: 30px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 20px;
+    padding: 6px;
+    margin-left: 70px;  
+    text-decoration: none;
+}
+.expertise-footerbtn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#exp-to-projects{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 40px;
+    height: 45px;
+    padding: 3px;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    margin-left: 50px;
+    margin: 20px;
+    text-decoration: none;
+    width: 100px;
+}
+#exp-to-projects:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+
+/*--------- levels --------*/
+#level-content-cont{
+    margin-top: 40px;
+    margin-left: 5px;
+}
+#exp-level-subhead{
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 40px;
+}
+.exp-level{
+    display: flex;
+    display: block;
+    height: 25px;
+    margin-bottom: 30px;
+}
+.exp-level-txt{
+    color: lightcyan;
+    font-size: 20px;
+}
+.exp-level-line-cont{
+    height: 15px;
+    width: 300px;
+    border-radius: 15px;
+    box-shadow: 1px 1px 3px cyan;
+    float: right;
+    margin-top: 2px;
+    margin-right: 35px;
+}
+.exp-level-line{
+    height: 15px;
+    border-radius: 10px;
+    background-color: cyan;
+}
+
+/*--------- levels animation ---------*/
+#LINE-A{
+    width: 270px;
+    
+    animation: levelLINE-A 5s ease-out normal;
+}
+@keyframes levelLINE-A{
+    from{
+        width: 0px;
+    }
+    to{
+        
+    }
+}
+#LINE-B{
+    width: 220px;
+    
+    animation: levelLINE-B 5s ease-out  normal;
+}
+@keyframes levelLINE-B{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 220px;
+    }
+} 
+#LINE-C{
+    width: 160px;
+    
+    animation: levelLINE-C 5s ease-out  normal;
+}
+@keyframes levelLINE-C{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 160px;
+    }
+} 
+#LINE-D{
+    width: 110px;
+    
+    animation: levelLINE-D 5s ease-out  normal;
+}
+@keyframes levelLINE-D{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 110px;
+    }
+} 
+#LINE-E{
+    width: 190px;
+    
+    animation: levelLINE-E 5s ease-out  normal;
+}
+@keyframes levelLINE-E{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 190px;
+    }
+} 
+#LINE-F{
+    width: 90px;
+    
+    animation: levelLINE-F 5s ease-out  normal;
+}
+@keyframes levelLINE-F{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 90px;
+    }
+} 
+#LINE-G{
+    width: 280px;
+    
+    animation: levelLINE-G 5s ease-out  normal;
+}
+@keyframes levelLINE-G{
+    from{
+        width: 0px;
+    }
+    to{
+        width: 280px;
+    }
+}
+
+}

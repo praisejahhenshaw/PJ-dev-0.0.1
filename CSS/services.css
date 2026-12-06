@@ -1,0 +1,563 @@
+
+#services{
+    margin-top: 80px;
+}
+
+/*=============== HEAD containner ==============*/
+#services-headcont{
+    margin: 10px;
+}
+#services-headtxt{
+    text-align: center;
+    text-shadow: 1px 1px 3px lightcyan;
+    font-size: 45px;
+    font-weight: bolder;
+}
+#services-Sub-headtxt{
+    text-align: center;
+    font-size: 23px;
+}
+#services-head-parag{
+    height: 55px;
+    width: 300px;
+    border-left: 4px solid cyan;
+    border-radius: 3px;
+    padding-left: 5px;
+    margin-left: 10px;
+    margin-top: 5px;
+    font-size: 16px;
+}
+
+
+/*=============== MAIN containner ==============*/
+#Services-main-cont{
+    margin: 5px;
+    
+    margin-bottom: 20px;
+}
+.Services-main-card{
+    height: 320px;
+    width: 270px;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 25px;
+    border: 1px solid blue;
+    background-color: darkblue;
+    padding: 10px;
+}
+.Services-card-img{
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    margin-left: 100px;
+    margin-top: 20px;
+}
+.Services-card-headtxt{
+    text-align: center;
+    font-size: 27px;
+}
+.Services-card-bodytxt{
+    text-align: center;
+    font-size: 18px;
+    border: 2px solid blue;
+    border-radius: 30px;
+    height: 40px;
+    padding: 5px;
+}
+.Services-card-btn{
+    width: auto;
+    height: 23px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 16px;
+    padding: 3px;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.Services-card-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+
+
+
+
+
+/*---------prefer cont--------*/
+.serv-prefer-cont{
+    height: 100px;
+    width: 250px;
+    border-radius: 5px;
+    border: 2px solid cyan;
+    
+    margin-top: 15px;
+    margin-left: 50px;
+}
+.serv-prefer-img{
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    margin: 15px;
+    float: left;
+}
+.serv-prefer-txt{
+    height: 150px;
+    width: 300px;
+}
+.Prefer-txtA{
+    font-size: 17px;
+}
+.Prefer-txtB{
+    font-size: 13px;
+}
+.Prefer-txtC{
+    font-size: 12px;
+}
+.Prefer-button{
+    width: 150px;
+    height: 22px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 20px;
+    box-shadow: 1px 1px 3px cyan;
+    padding: 1px;
+    margin: 2px;
+    text-decoration: none;
+}
+.Prefer-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+
+
+/*======= FOOTERS containner ========*/
+#Services-footer-cont{
+    margin-bottom: 70px;
+}
+    
+    /*--------something else container-------*/
+#something-else{
+    height: 100px;
+    width: 300px;
+    border-radius: 15px;
+    border: 2px solid cyan;
+    padding: 5px;
+    margin-top: 20px;
+    margin-left: 15px;
+    background-color: darkblue;
+}
+.something-else-img{
+    height: 60px;
+    width: 60px;
+    border-radius: 30px;
+    margin: 5px;
+    float: left;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+.something-else-txt-cont{
+    height: 150px;
+    width: 310px;
+    padding: 2px;
+}
+.something-else-txtA{
+    font-size: 16px;
+    display: inline-block;
+}
+.something-else-txtB{
+    font-size: 12px;
+}
+#something-else-button{
+    width: 150px;
+    height: 25px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 20px;
+    box-shadow: 1px 1px 3px cyan;
+    padding: 3px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 16px;
+}
+#something-else-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+
+
+
+
+/*=========================================
+            TABLET MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+
+    
+#services{
+    margin-top: 120px;
+}
+
+/*=============== HEAD containner ==============*/
+#services-headcont{
+    margin: 20px;
+}
+#services-headtxt{
+    text-align: center;
+    text-shadow: 1px 1px 3px lightcyan;
+    font-size: 55px;
+    font-weight: bolder;
+}
+#services-Sub-headtxt{
+    text-align: center;
+    font-size: 33px;
+}
+#services-head-parag{
+    height:65px;
+    width: 550px;
+    border-left: 4px solid cyan;
+    border-radius: 3px;
+    padding-left: 5px;
+    margin-left: 10px;
+    margin-top: 5px;
+    font-size: 21px;
+    margin-bottom: 30px;
+}
+
+
+/*=============== MAIN containner ==============*/
+#Services-main-cont{
+    margin: 10px;
+    
+    margin-bottom: 20px;
+}
+.Services-main-card{
+    height: 100%;
+    width: 50%;
+    border-radius: 20px;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 25%;
+    border: 1px solid blue;
+    background-color: darkblue;
+    padding: 10px;
+}
+.Services-card-img{
+    height: 40%;
+    width: 40%;
+    border-radius: 30%;
+    margin-left: 25%;
+    margin-top: 25px;
+}
+.Services-card-headtxt{
+    text-align: center;
+    font-size: 32px;
+}
+.Services-card-bodytxt{
+    text-align: center;
+    font-size: 24px;
+    border: 2px solid blue;
+    border-radius: 30px;
+    height: 60px;
+    padding: 5px;
+}
+.Services-card-btn{
+    width: auto;
+    height: 30px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 25%;
+    font-size: 23px;
+    padding: 5px;
+    margin-left: 30%;
+    text-decoration: none;
+}
+.Services-card-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+
+
+
+
+
+/*---------prefer cont--------*/
+.serv-prefer-cont{
+    height: 100px;
+    width: 250px;
+    border-radius: 5px;
+    border: 2px solid cyan;
+    
+    margin-top: 15px;
+    margin-left: 50px;
+}
+.serv-prefer-img{
+    height: 50px;
+    width: 50px;
+    border-radius: 5px;
+    margin: 15px;
+    float: left;
+}
+.serv-prefer-txt{
+    height: 150px;
+    width: 300px;
+}
+.Prefer-txtA{
+    font-size: 17px;
+}
+.Prefer-txtB{
+    font-size: 13px;
+}
+.Prefer-txtC{
+    font-size: 12px;
+}
+.Prefer-button{
+    width: 150px;
+    height: 22px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 20px;
+    box-shadow: 1px 1px 3px cyan;
+    padding: 1px;
+    margin: 2px;
+    text-decoration: none;
+}
+.Prefer-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+
+
+/*======= FOOTERS containner ========*/
+#Services-footer-cont{
+    margin-bottom: 70px;
+}
+    
+    /*--------something else container-------*/
+#something-else{
+    height: 25%;
+    width: 60%;
+    border-radius: 15px;
+    border: 2px solid cyan;
+    padding: 5px;
+    margin-top: 20px;
+    margin-left: 20%;
+    background-color: darkblue;
+    display: flex;
+}
+.something-else-img{
+    height: 100px;
+    width: 100px;
+    border-radius: 30px;
+    margin: 5px;
+    float: left;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+.something-else-txt-cont{
+    height: 150px;
+    width: 310px;
+    padding: 2px;
+}
+.something-else-txtA{
+    font-size: 25px;
+    display: inline-block;
+}
+.something-else-txtB{
+    font-size: 16px;
+}
+#something-else-button{
+    width: 250px;
+    height: 35px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 20px;
+    box-shadow: 1px 1px 3px cyan;
+    padding: 3px;
+    margin: 5px;
+    text-decoration: none;
+    font-size: 25px;
+}
+#something-else-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+
+
+}
+
+
+
+
+
+/*=========================================
+            LAPTOPS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+
+#services{
+    margin-top: 120px;
+}
+
+/*=============== HEAD containner ==============*/
+#services-headcont{
+    margin: 30px;
+}
+#services-headtxt{
+    text-align: center;
+    text-shadow: 1px 1px 3px lightcyan;
+    font-size: 70px;
+    font-weight: bolder;
+}
+#services-Sub-headtxt{
+    text-align: center;
+    font-size: 35px;
+}
+#services-head-parag{
+    height: 100px;
+    width: 550px;
+    border-left: 7px solid cyan;
+    border-radius: 3px;
+    padding-left: 15px;
+    margin: 30px;
+    font-size: 25px;
+}
+
+
+/*=============== MAIN containner ==============*/
+#Services-main-cont{
+    height: 700px;
+    width: 1500px;
+    border: 3px solid cyan;
+    background-color: #00008abc;
+    border-radius: 30px;
+    display: flex;
+    margin-right: 20px;
+    overflow-x: scroll;
+    float: right;
+}
+.Services-main-card{
+    height: 700px;
+    width: 450px;
+    border-radius: 30px;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    margin-left: 50px;
+    border: 3px solid blue;
+    background-color: darkblue;
+    padding: 15px;
+}
+.Services-card-img{
+    height: 150px;
+    width: 150px;
+    border-radius: 10px;
+    margin-left: 100px;
+    margin-right: 100px;
+    margin-top: 30px;
+}
+.Services-card-headtxt{
+    text-align: center;
+    font-size: 35px;
+}
+.Services-card-bodytxt{
+    text-align: center;
+    font-size: 25px;
+    border: 2px solid blue;
+    border-radius: 30px;
+    height: 60px;
+    padding: 10px;
+}
+.Services-card-btn{
+    width: auto;
+    height: 50px;
+    text-align: center;
+    border-style: none;
+    border-radius: 30px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 25px;
+    padding: 15px;
+    margin-left: 50px;
+    text-decoration: none;
+}
+.Services-card-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+
+
+/*======= FOOTERS containner ========*/
+#Services-footer-cont{
+    margin-bottom: 70px;
+}
+    
+    /*--------something else container-------*/
+#something-else{
+    height: 300px;
+    width: 30  0px;
+    border-radius: 25px;
+    border: px solid cyan;
+    padding: 10px;
+    margin-top: 50px;
+    margin-left: 10px;
+    background-color: darkblue;
+}
+.something-else-img{
+    height: 80px;
+    width: 80px;
+    border-radius: 40px;
+    margin: 10px;
+    float: left;
+    margin-top: 25px;
+    margin-right: 10px;
+}
+.something-else-txt-cont{
+    height: 150px;
+    width: 310px;
+    padding: 2px;
+}
+.something-else-txtA{
+    font-size: 25px;
+    display: inline-block;
+}
+.something-else-txtB{
+    font-size: 18px;
+}
+#something-else-button{
+    width: 250px;
+    height: 35px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 30px;
+    box-shadow: 1px 1px 3px cyan;
+    padding: 5px;
+    margin: 10px;
+    text-decoration: none;
+    font-size: 20px;
+}
+#something-else-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+
+
+}

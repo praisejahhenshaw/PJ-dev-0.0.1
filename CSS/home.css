@@ -1,0 +1,615 @@
+
+#home{
+    margin-top: 100px;
+    padding-left: 15px;
+}
+
+/*=============== ARTICLE ===============*/
+
+#home-article{
+    margin: 2px;
+}
+#welcome{
+    font-size: larger;
+    color: blue;
+    text-shadow: 2px 2px 5px cyan;
+    text-align: center;
+}
+#im{
+    font-size: 20px;
+    color: lightcyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    height: 25px;
+    text-align: center;
+}
+#homeimg{
+    height: 250px;
+    width: 250px;
+    border-radius: 150px;
+    box-shadow: 5px 5px 10px blue;
+    text-align: center;
+}
+#i-build{
+    font-size: 15px;
+    width: 200px;
+    border-left-style: solid;
+    border-left-color: blue;
+    border-left-width: 3px;
+    border-radius: 5px;
+    margin-left: 40px;
+    text-align: left;
+    padding: 7px;
+}
+#look{
+    font-size: 14px;
+    color: lightcyan;
+    margin-left: 5px;
+}
+.home-btn{
+    width: auto;
+    height: 20px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 13px;
+    padding: 3px;
+    text-decoration: none;
+}
+.home-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#explore-btn{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 20px;
+    height: 30px;
+    padding: 3px;
+    text-decoration: none;
+}
+#explore-btn:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+#lets{
+    width: 120px;
+    color: cyan;
+    border-style: solid;
+    border-color: blue;
+    border-width: 2px;
+    border-radius: 15px;
+    margin-left: 200px;
+    padding: 5px;
+    text-align: center;
+}
+/*=============== SLIDE ================*/
+
+
+#home-slide{
+    height: 55px;
+    border-style: solid;
+    border-color: blue;
+    border-width: 2px;
+    border-radius: 15px;
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+    padding: 8px;
+    width: 300px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    text-align: center;
+
+    scrollbar-width: none;
+}
+
+#home-slide::-webkit-scrollbar {
+    display: none;
+}
+
+#slider-track{
+    display: flex;
+    width: max-content;
+    gap: 15px;
+
+    animation: slideMove 8s ease-in-out infinite alternate;
+}
+
+.slidebox{
+    min-width: 180px;
+    height: 45px;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 15px;
+    margin-left: 7px;
+    background: navy;
+
+    display: grid;
+    place-items: center;
+}
+
+@keyframes slideMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-490px);
+    }
+}
+
+/*=============== FOOTER ================*/
+
+#home-footer{
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    border-color: blue;
+    background-color: navy;
+    margin-top: 30px;
+    margin-bottom: 70px;
+    height: 170px;
+    padding-top: 30px;
+    padding-left: 20px;
+    text-align: center;
+}
+#home-footer-btn{
+    width: auto;
+    height: 23px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 3px 3px 5px cyan;
+    margin: 10px;
+    font-size: 16px;
+    padding: 6px;
+    text-decoration: none;
+}
+#home-footer-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+.home-footer-hd{
+    width: 150px;
+    font-size: 15px;
+    padding: 1px;
+    display: block;
+    margin-top: 5px;
+}
+.home-footer-txt{
+    width: 150px;
+    font-size: 10px;
+    padding: 1px;
+    display: block;
+}
+#homelink-cont{
+    text-decoration: none;
+}
+.home-social-links{
+    height: 30px;
+    width: 30px;
+    border-radius: 13px;
+    box-shadow: 2px 2px 7px blue;
+    margin: 7px;
+}
+
+
+/*=========================================
+            TABLETS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+
+    #home{
+    margin-top: 140px;
+    padding-left: 25px;
+}
+
+/*=============== ARTICLE ===============*/
+
+#home-article{
+    margin: 2px;
+}
+#welcome{
+    font-size: xx-large;
+    color: blue;
+    text-shadow: 2px 2px 5px cyan;
+    text-align: center;
+}
+
+#im{
+    font-size: 22px;
+    color: lightcyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    height: 30px;
+    text-align: center;
+}
+#homeimg{
+    height: 250px;
+    width: 250px;
+    border-radius: 150px;
+    box-shadow: 5px 5px 10px blue;
+    text-align: center;
+    margin-left: 30%;
+}
+#i-build{
+    font-size: 15px;
+    width: 200px;
+    border-left-style: solid;
+    border-left-color: blue;
+    border-left-width: 3px;
+    border-radius: 5px;
+    margin-left: 25%;
+    text-align: left;
+    padding: 7px;
+}
+#look{
+    font-size: 14px;
+    color: lightcyan;
+    margin-left: 15%;
+}
+.home-btn{
+    width: auto;
+    height: 20px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 13px;
+    padding: 3px;
+    text-decoration: none;
+    margin-left: 15%;
+}
+.home-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#explore-btn{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 20px;
+    height: 30px;
+    padding: 3px;
+    text-decoration: none;
+}
+#explore-btn:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+#lets{
+    width: 120px;
+    color: cyan;
+    border-style: solid;
+    border-color: blue;
+    border-width: 2px;
+    border-radius: 15px;
+    margin-left: 200px;
+    padding: 5px;
+    text-align: right;
+}
+/*=============== SLIDE ================*/
+
+
+#home-slide{
+    height: 55px;
+    border-style: solid;
+    border-color: blue;
+    border-width: 2px;
+    border-radius: 15px;
+    margin: 10px;
+    display: flex;
+    gap: 10px;
+    overflow-x: scroll;
+    padding: 8px;
+    width: 400px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    text-align: center;
+    
+    scrollbar-width: none;
+}
+
+#home-slide::-webkit-scrollbar {
+    display: none;
+}
+
+#slider-track{
+    display: flex;
+    width: max-content;
+    gap: 15px;
+
+    animation: slideMove 8s ease-in-out infinite alternate;
+}
+
+.slidebox{
+    min-width: 180px;
+    height: 45px;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 15px;
+    margin-left: 7px;
+    background: navy;
+
+    display: grid;
+    place-items: center;
+}
+
+@keyframes slideMove {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(-490px);
+    }
+}
+
+/*=============== FOOTER ================*/
+
+#home-footer{
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    border-color: blue;
+    background-color: navy;
+    margin-top: 30px;
+    margin-bottom: 70px;
+    height: 400px;
+    padding-top: 30px;
+    padding-left: 20px;
+    text-align: center;
+}
+#home-footer-btn{
+    width: auto;
+    height: 23px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 3px 3px 5px cyan;
+    margin: 10px;
+    font-size: 16px;
+    padding: 6px;
+    text-decoration: none;
+}
+#home-footer-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+.home-footer-hd{
+    width: 150px;
+    font-size: 15px;
+    padding: 1px;
+    display: block;
+    margin-top: 5px;
+}
+.home-footer-txt{
+    width: 150px;
+    font-size: 10px;
+    padding: 1px;
+    display: block;
+}
+#homelink-cont{
+    text-decoration: none;
+}
+.home-social-links{
+    height: 30px;
+    width: 30px;
+    border-radius: 13px;
+    box-shadow: 2px 2px 7px blue;
+    margin: 7px;
+}
+
+
+}
+
+
+
+
+/*=========================================
+            LAPTOPS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+    #home{
+    margin-top: 200px;
+}
+
+/*=============== ARTICLE ===============*/
+
+#home-article{
+    margin: 2px;
+    padding-left: 200px;
+}
+#welcome{
+    font-size: xx-large;
+    color: blue;
+    text-shadow: 2px 2px 5px cyan;
+}
+#im{
+    font-size: 20px;
+    color: lightcyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    height: 40px;
+    width: 400px;
+    text-align: center;
+    margin-top: 40px;
+}
+#homeimg{
+    height: 500px;
+    width: 500px;
+    border-radius: 250px;
+    box-shadow: 5px 5px 10px blue;
+    float: right;
+    margin-right: 100px;;
+}
+#i-build{
+    font-size: 20px;
+    width: 400px;
+    border-left-style: solid;
+    border-left-color: blue;
+    border-left-width: 5px;
+    border-radius: 5px;
+    margin-left: 40px;
+    text-align: left;
+    padding: 7px;
+}
+#look{
+    font-size: 17px;
+    color: lightcyan;
+    margin-left: 10px;
+}
+.home-btn{
+    width: auto;
+    height: 40px;
+    text-align: center;
+    border-style: none;
+    border-radius: 30px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 40px;
+    font-size: 18px;
+    padding: 7px;
+    text-decoration: none;
+}
+.home-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#explore-btn{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 25px;
+    height: 40px;
+    padding: 7px;
+    text-decoration: none;
+}
+#explore-btn:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+/*=============== SLIDE ================*/
+
+
+#home-slide{
+    height: 80px;
+    border-style: solid;
+    border-color: blue;
+    border-width: 5px;
+    border-radius: 25px;
+    margin: 50px;
+    display: flex;
+    gap: 20px;
+    overflow-x: scroll;
+    padding: 12px;
+    width: 800px;
+    overflow-x: auto;
+    overflow-y: hidden;
+    text-align: center;
+
+    scrollbar-width: none;
+}
+
+#home-slide::-webkit-scrollbar {
+    display: none;
+}
+
+#slider-track{
+    display: flex;
+    width: max-content;
+    gap: 15px;
+
+    animation: slideMove 8s ease-in-out infinite alternate;
+}
+
+.slidebox{
+    min-width: 250px;
+    height: 80px;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    margin-left: 20px;
+    background: navy;
+
+    animation: none;
+}
+
+/*=============== FOOTER ================*/
+
+#home-footer{
+    border-style: solid;
+    border-width: 1px;
+    border-radius: 20px;
+    border-color: blue;
+    background-color: navy;
+    margin-top: 30px;
+    margin-bottom: 70px;
+    height: 270px;
+    padding-top: 50px;
+    padding-left: 20px;
+    text-align: center;
+}
+#home-footer-btn{
+    width: auto;
+    height: 30px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 3px 3px 5px cyan;
+    margin: 50px;
+    font-size: 19px;
+    padding: 9px;
+    text-decoration: none;
+}
+#home-footer-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+.home-footer-hd{
+    width: 170px;
+    font-size: 20px;
+    padding: 1px;
+    display: block;
+    margin-top: 5px;
+}
+.home-footer-txt{
+    width: 170px;
+    font-size: 15px;
+    padding: 1px;
+    display: block;
+}
+#homelink-cont{
+    text-decoration: none;
+}
+#foot-linktxt{
+    font-size: 15px;
+}
+.home-social-links{
+    height: 50px;
+    width: 50px;
+    border-radius: 18px;
+    box-shadow: 2px 2px 7px blue;
+    margin: 20px;
+}
+
+}
+
+
+/*=========================================
+            MONITORS MEDIA CSS
+=========================================*/

@@ -1,0 +1,390 @@
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: darkblue;
+    background-image: url("../ASSETS/Background_image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh; 
+    background-attachment: fixed;
+    color: lightcyan;
+}
+.icon{
+    height: 15px;
+    width: 15px;
+    stroke: darkblue;
+    fill: none;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    padding-top: 15px;
+}
+
+/*=============== HEADER =================*/
+
+#header-cont{
+    display: flex;
+    gap: 58px;
+    position: fixed;
+    top: 0px;
+    border-radius: 15px;
+    background: darkblue;
+    box-shadow: 1px 1px 3px cyan;
+    left: 0px;
+    width: 100%;
+}
+
+/*--------logo---------*/
+#navlogo{
+    display: flex;
+    gap: 5px;
+    padding: 3px;
+    margin: 3px;
+    height: 45px;
+    border-bottom-style: solid;
+    border-bottom-width: 2px;
+    border-bottom-color: blue;
+    border-bottom-left-radius: 10px;
+    border-bottom-right-radius: 10px;
+    text-decoration: none;
+}
+#logo{
+    height: 40px;
+    width: 40px;
+    border-radius: 20px;
+}
+#logoname{
+    color: white;
+    padding-bottom: 5px;
+    font-size: x-larger;
+    font-weight: bold;
+}
+.pj{
+    color: blue;
+    text-shadow: 1px 1px 2px white;
+}
+
+/*------Navigation-----*/
+#nav-button-contA{
+    display: flex;
+    gap: 4px;
+    z-index: 1000;
+    position: fixed;
+    bottom: 2px;
+    left: 0px;
+    color: white;
+    padding: 7px;
+    border-radius: 15px;
+    background-color: darkblue;
+    box-shadow: 1px 1px 3px cyan;
+    width: 100%;
+}
+.navbtnA{
+    width: 20%;
+    height: 22px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 20px;
+    box-shadow: 1px 1px 3px cyan;
+    text-decoration: none;
+    font-size: 13px;
+    padding-top: 6px;
+}
+    
+.navbtnA:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 15px;
+}
+#nav-button-contB{
+    display: flex;
+    gap: 5px;
+    top: 16px;
+    right: 10px;
+    
+    z-index: 1000px;
+    position: fixed;
+}
+.navbtnB{
+    width: 55px;
+    height: 19px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    text-decoration: none;
+    font-size: 13px;
+    padding-top: 5px;
+}
+.navbtnB:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 12px;
+}
+
+
+
+
+/*=========================================
+            TABLETS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+    
+    .icon{
+    height: 15px;
+    width: 15px;
+    stroke: darkblue;
+    fill: none;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    padding-top: 15px;
+}
+
+/*=============== HEADER =================*/
+
+#header-cont{
+    display: flex;
+    gap: 58px;
+    position: fixed;
+    top: 0px;
+    border-radius: 15px;
+    background: darkblue;
+    box-shadow: 1px 1px 3px cyan;
+    width: 100%;
+    height: 70px;
+}
+
+/*--------logo---------*/
+#navlogo{
+    display: flex;
+    gap: 5px;
+    padding: 3px;
+    margin: 3px;
+    margin-left: 20px;
+    height: 55px;
+    border-bottom-style: solid;
+    border-bottom-width: 3px;
+    border-bottom-color: blue;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-decoration: none;
+}
+#logo{
+    height: 55px;
+    width: 55px;
+    border-radius: 30px;
+}
+#logoname{
+    color: white;
+    padding-bottom: 7px;
+    font-size: 20px;
+    font-weight: bold;
+}
+.pj{
+    color: blue;
+    text-shadow: 1px 1px 2px white;
+}
+
+/*------Navigation-----*/
+#nav-button-contA{
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+    position: fixed;
+    top: 5px;
+    left: 200px;
+    color: white;
+    padding: 7px;
+    border-radius: 25px;
+    background-color: darkblue;
+    box-shadow: none;
+    height: 50px;
+    width: 50%;
+}
+.navbtnA{
+    width: 90px;
+    height: 30px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 40px;
+    box-shadow: 1px 1px 3px cyan;
+    text-decoration: none;
+    font-size: 15px;
+    padding-top: 8px;
+    margin-top: 3px;
+}
+    
+.navbtnA:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 15px;
+}
+#nav-button-contB{
+    display: flex;
+    top: 10px;
+    right: 50px;
+
+    z-index: 1000px;
+    position: fixed;
+
+}
+.navbtnB{
+    width: 80px;
+    height: 25px;
+    text-align: center;
+    border-style: none;
+    border-radius: 40px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    text-decoration: none;
+    font-size: 14px;
+    padding-top: 5px;
+    margin-top: 9px;
+    margin-left: 5px;
+}
+.navbtnB:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 14px;
+}
+
+}
+
+
+
+
+/*=========================================
+            LAPTOPS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+    
+    .icon{
+    height: 15px;
+    width: 15px;
+    stroke: darkblue;
+    fill: none;
+    stroke-width: 2px;
+    stroke-linecap: round;
+    padding-top: 15px;
+}
+
+/*=============== HEADER =================*/
+
+#header-cont{
+    display: flex;
+    gap: 58px;
+    position: fixed;
+    top: 0px;
+    border-radius: 15px;
+    background: darkblue;
+    box-shadow: 1px 1px 3px cyan;
+    width: 1900px;
+    height: 100px;
+}
+
+/*--------logo---------*/
+#navlogo{
+    display: flex;
+    gap: 5px;
+    padding: 3px;
+    margin: 3px;
+    margin-left: 20px;
+    height: 75px;
+    border-bottom-style: solid;
+    border-bottom-width: 6px;
+    border-bottom-color: blue;
+    border-bottom-left-radius: 20px;
+    border-bottom-right-radius: 20px;
+    text-decoration: none;
+}
+#logo{
+    height: 85px;
+    width: 85px;
+    border-radius: 20px;
+}
+#logoname{
+    color: white;
+    padding-bottom: 7px;
+    font-size: 30px;
+    font-weight: bold;
+}
+.pj{
+    color: blue;
+    text-shadow: 1px 1px 2px white;
+}
+
+/*------Navigation-----*/
+#nav-button-contA{
+    display: flex;
+    justify-content: space-between;
+    z-index: 1000;
+    position: fixed;
+    top: 5px;
+    left: 500px;
+    color: white;
+    padding: 7px;
+    border-radius: 25px;
+    background-color: darkblue;
+    box-shadow: none;
+    height: 80px;
+    width: 50%;
+}
+.navbtnA{
+    width: 120px;
+    height: 40px;
+    text-align: center;
+    background-color: darkblue;
+    color: cyan;
+    border-style: none;
+    border-radius: 40px;
+    box-shadow: 1px 1px 3px cyan;
+    text-decoration: none;
+    font-size: 20px;
+    padding-top: 8px;
+    margin-top: 15px;
+}
+    
+.navbtnA:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 20px;
+}
+#nav-button-contB{
+    display: flex;
+    justify-content: space-between;
+    top: 16px;
+    right: 100px;
+    width: 12%;
+
+    z-index: 1000px;
+    position: fixed;
+
+}
+.navbtnB{
+    width: 100px;
+    height: 35px;
+    text-align: center;
+    border-style: none;
+    border-radius: 40px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    text-decoration: none;
+    font-size: 18px;
+    padding-top: 5px;
+    margin-top: 17px;
+}
+.navbtnB:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 18px;
+}
+
+}

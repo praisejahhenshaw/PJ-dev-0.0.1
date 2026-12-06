@@ -1,0 +1,699 @@
+
+#about{
+    margin-top: 90px;
+}
+
+/*=============== ARTICLE A ==============*/
+
+#abt-me{
+    font-size: 45px;
+    text-shadow: 1px 1px 3px cyan;
+    color: lightcyan;
+    text-align: center;
+}
+#abt-hi{
+    font-weight: bold;
+    text-align: center;
+}
+#abt-praise{
+    color: cyan;
+    font-size: larger;
+    text-shadow: 1px 1px 2px lightcyan;
+}
+#abt-pj{
+    font-size: larger;
+    color: white;
+    text-shadow: 1px 1px 2px blue;
+}
+#abt-dev{
+    font-size: larger;
+    color: blue;
+    text-shadow: 1px 2px 2px lightcyan;
+}
+
+/*=============== ABOUT IMG ==============*/
+
+.image-wrapper {
+    width: 210px;
+    height: 210px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 35px;
+    margin-left: 60px;
+}
+
+/* Profile image */
+.image-wrapper #aboutme-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 2;
+    box-shadow: 10px 10px 10px cyan;
+    border-radius: 50%;
+    background-color: darkblue;
+}
+
+/* Animated rings */
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 4px dashed white;
+    animation: rotate 8s linear infinite reverse;
+}
+
+/* First ring */
+.ring1 {
+    width: 180px;
+    height: 180px;
+}
+
+/* Second ring */
+.ring2 {
+    width: 200px;
+    height: 200px;
+    border-color:cyan;
+    border-width: 30px;
+    border-style: dashed;
+    animation-duration: 6s;
+    animation-direction: alternate;
+}
+
+/* Third ring */
+.ring3 {
+    width: 220px;
+    height: 220px;
+    border-color: blue;
+    border-width: 12px;
+    border-style: dashed;
+    animation-duration: 35s;
+    animation-direction: normal;
+}
+
+/* Rotation */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*=============== ARTICLE B ==============*/
+
+#about-article-B{
+    margin-bottom: 30px;
+}
+#about-txtA{
+    width: 300px;
+    text-align: center;
+}
+#about-txtB{
+    width: 300px;
+    height: 570px;
+    padding: 7px;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: navy;
+    color: white;
+    border: 3px solid cyan;
+    border-radius: 30px;
+    
+    overflow-y: scroll;
+    
+    left: 20px;
+    top: 5px;
+    position: fixed;
+    z-index: 2500;
+    
+    display: none;
+    
+    animation: about-more-cont-animation 2s ease-out  normal;
+}
+@keyframes about-more-cont-animation{
+    from{
+        transform: scale(0,0);
+    }
+    to{
+        transform: scale(1,1);
+    }
+} 
+#more-close{
+    width: 35px;
+    height: 35px;
+    float: right;
+    margin: 3px;
+    position: fixed;
+}
+#more-close:hover circle, path{
+    stroke: red;
+}
+.more-txts{
+    margin: 6px;
+    text-align: center;
+}
+
+#read-more-content{
+    margin-top: 10px;
+}
+.reading{
+    margin: 5px;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    padding: 10px;
+}
+.bottom-btn{
+    width: auto;
+    height: 20px;
+    text-align: center;
+    border-style: none;
+    border-radius: 20px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 10px;
+    font-size: 13px;
+    padding: 3;
+    margin-left: 20px;
+    text-decoration: none;
+}
+.bottom-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#bottom-btn{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 20px;
+    height: 30px;
+    padding: 3px;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    margin-left: 35px;
+    text-decoration: none;
+}
+#bottom-btn:hover{
+    background-color: blue;
+    color: cyan;
+}
+#homelink-cont{
+    display: flex;
+    text-decoration: none;
+    margin-top: 35px;
+    margin-bottom: 100px;
+    margin-left: 60px;
+}
+.home-social-links{
+    height: 30px;
+    width: 30px;
+    border-radius: 13px;
+    box-shadow: 2px 2px 7px blue;
+    margin: 7px;
+}
+#links-headtxt{
+    text-align: center;
+    font-size: 13px;
+}
+
+
+
+/*=========================================
+            TABLET MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+
+    #about{
+    margin-top: 110px;
+}
+
+/*=============== ARTICLE A ==============*/
+
+#abt-me{
+    font-size: 55px;
+    text-shadow: 1px 1px 3px cyan;
+    color: lightcyan;
+    text-align: center;
+}
+#abt-hi{
+    font-weight: bold;
+    text-align: center;
+    font-size: large;
+}
+#abt-praise{
+    color: cyan;
+    font-size: larger;
+    text-shadow: 1px 1px 2px lightcyan;
+}
+#abt-pj{
+    font-size: larger;
+    color: white;
+    text-shadow: 1px 1px 2px blue;
+}
+#abt-dev{
+    font-size: larger;
+    color: blue;
+    text-shadow: 1px 2px 2px lightcyan;
+}
+
+/*=============== ABOUT IMG ==============*/
+
+.image-wrapper {
+    width: 210px;
+    height: 210px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 55px;
+    margin-left: 30%;
+}
+
+/* Profile image */
+.image-wrapper #aboutme-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 2;
+    box-shadow: 10px 10px 10px cyan;
+    border-radius: 50%;
+    background-color: darkblue;
+}
+
+/* Animated rings */
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 4px dashed white;
+    animation: rotate 8s linear infinite reverse;
+}
+
+/* First ring */
+.ring1 {
+    width: 180px;
+    height: 180px;
+}
+
+/* Second ring */
+.ring2 {
+    width: 200px;
+    height: 200px;
+    border-color:cyan;
+    border-width: 30px;
+    border-style: dashed;
+    animation-duration: 6s;
+    animation-direction: alternate;
+}
+
+/* Third ring */
+.ring3 {
+    width: 220px;
+    height: 220px;
+    border-color: blue;
+    border-width: 12px;
+    border-style: dashed;
+    animation-duration: 35s;
+    animation-direction: normal;
+}
+
+/* Rotation */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*=============== ARTICLE B ==============*/
+
+#about-article-B{
+    margin-bottom: 50px;
+    border: 5px solid blue;
+    background-color: darkblue;
+    margin: 100px;
+    border-radius: 30px;
+    width: 700px;
+    height: 800px;
+}
+#about-txtA{
+    width: 500px;
+    margin: 100px;
+    text-align: center;
+    font-size: xx-large;
+}
+#about-txtB{
+    width: 600px;
+    height: 800px;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: navy;
+    color: white;
+    border: 5px solid cyan;
+    border-radius: 30px;
+    
+    overflow-y: scroll;
+    
+    left: 200px;
+    top: 250px;
+    position: fixed;
+    z-index: 2500;
+    
+    display: none;
+    
+    animation: about-more-cont-animation 2s ease-out  normal;
+}
+@keyframes about-more-cont-animation{
+    from{
+        transform: scale(0,0);
+    }
+    to{
+        transform: scale(1,1);
+    }
+} 
+#more-close{
+    width: 35px;
+    height: 35px;
+    float: right;
+    margin: 3px;
+    position: fixed;
+}
+#more-close:hover circle, path{
+    stroke: red;
+}
+.more-txts{
+    margin: 6px;
+    text-align: center;
+}
+
+#read-more-content{
+    margin-top: 10px;
+}
+.reading{
+    margin: 5px;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    padding: 10px;
+}
+.bottom-btn{
+    width: auto;
+    height: 40px;
+    text-align: center;
+    border-style: none;
+    border-radius: 40px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 30px;
+    font-size: 17px;
+    padding: 5px;
+    margin-left: 120px;
+    text-decoration: none;
+}
+.bottom-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#bottom-btn{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 30px;
+    height: 30px;
+    padding: 6px;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    margin-left:200px;
+    text-decoration: none;
+}
+#bottom-btn:hover{
+    background-color: blue;
+    color: cyan;
+}
+#homelink-cont{
+    display: flex;
+    text-decoration: none;
+    margin-top: 35px;
+    margin-bottom: 100px;
+    margin-left: 130px;
+}
+.home-social-links{
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    box-shadow: 2px 2px 7px blue;
+    margin: 20px;
+}
+#links-headtxt{
+    text-align: center;
+    font-size: 16px;
+}
+
+    
+}
+
+
+
+
+/*=========================================
+            LAPTOPS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+
+    #about{
+    margin-top: 170px;
+}
+
+/*=============== ARTICLE A ==============*/
+
+#abt-me{
+    font-size: 70px;
+    text-shadow: 1px 1px 3px cyan;
+    color: lightcyan;
+    text-align: center;
+}
+#abt-hi{
+    font-weight: bold;
+    text-align: center;
+    font-size: xx-large;
+}
+#abt-praise{
+    color: cyan;
+    font-size: xx-large;
+    text-shadow: 1px 1px 2px lightcyan;
+}
+#abt-pj{
+    font-size: xx-large;
+    color: white;
+    text-shadow: 1px 1px 2px blue;
+}
+#abt-dev{
+    font-size: xx-large;
+    color: blue;
+    text-shadow: 1px 2px 2px lightcyan;
+}
+
+/*=============== ABOUT IMG ==============*/
+
+.image-wrapper {
+    width: 500px;
+    height: 500px;
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px;
+    margin-right: 150px;
+    float: right;
+}
+
+/* Profile image */
+.image-wrapper #aboutme-img {
+    width: 400px;
+    height: 400px;
+    border-radius: 50%;
+    object-fit: cover;
+    z-index: 2;
+    box-shadow: 10px 10px 10px cyan;
+    border-radius: 50%;
+    background-color: darkblue;
+}
+
+/* Animated rings */
+.ring {
+    position: absolute;
+    border-radius: 50%;
+    border: 10px dashed white;
+    animation: rotate 8s linear infinite reverse;
+}
+
+/* First ring */
+.ring1 {
+    width: 450px;
+    height: 450px;
+}
+
+/* Second ring */
+.ring2 {
+    width: 500px;
+    height: 500px;
+    border-color:cyan;
+    border-width: 70px;
+    border-style: dashed;
+    animation-duration: 6s;
+    animation-direction: alternate;
+}
+
+/* Third ring */
+.ring3 {
+    width: 550px;
+    height: 550px;
+    border-color: blue;
+    border-width: 30px;
+    border-style: dashed;
+    animation-duration: 35s;
+    animation-direction: normal;
+}
+
+/* Rotation */
+@keyframes rotate {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/*=============== ARTICLE B ==============*/
+
+#about-article-B{
+    margin-bottom: 50px;
+    border: 5px solid blue;
+    background-color: darkblue;
+    margin: 100px;
+    border-radius: 30px;
+    width: 700px;
+    height: 800px;
+}
+#about-txtA{
+    width: 500px;
+    margin: 100px;
+    text-align: center;
+    font-size: xx-large;
+}
+#about-txtB{
+    width: 600px;
+    height: 800px;
+    padding: 10px;
+    margin-bottom: 10px;
+    text-align: center;
+    background-color: navy;
+    color: white;
+    border: 5px solid cyan;
+    border-radius: 30px;
+    
+    overflow-y: scroll;
+    
+    left: 600px;
+    top: 50px;
+    position: fixed;
+    z-index: 2500;
+    
+    display: none;
+    
+    animation: about-more-cont-animation 2s ease-out  normal;
+}
+@keyframes about-more-cont-animation{
+    from{
+        transform: scale(0,0);
+    }
+    to{
+        transform: scale(1,1);
+    }
+} 
+#more-close{
+    width: 35px;
+    height: 35px;
+    float: right;
+    margin: 3px;
+    position: fixed;
+}
+#more-close:hover circle, path{
+    stroke: red;
+}
+.more-txts{
+    margin: 6px;
+    text-align: center;
+}
+
+#read-more-content{
+    margin-top: 10px;
+}
+.reading{
+    margin: 5px;
+    box-shadow: 2px 2px 5px cyan;
+    border-radius: 20px;
+    padding: 10px;
+}
+.bottom-btn{
+    width: auto;
+    height: 40px;
+    text-align: center;
+    border-style: none;
+    border-radius: 40px;
+    color: cyan;
+    background-color: darkblue;
+    box-shadow: 2px 2px 5px cyan;
+    margin: 30px;
+    font-size: 17px;
+    padding: 5px;
+    margin-left: 120px;
+    text-decoration: none;
+}
+.bottom-btn:hover{
+    color: darkblue;
+    background-color: cyan;
+}
+#bottom-btn{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 30px;
+    height: 30px;
+    padding: 6px;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    margin-left:200px;
+    text-decoration: none;
+}
+#bottom-btn:hover{
+    background-color: blue;
+    color: cyan;
+}
+#homelink-cont{
+    display: flex;
+    text-decoration: none;
+    margin-top: 35px;
+    margin-bottom: 100px;
+    margin-left: 130px;
+}
+.home-social-links{
+    height: 50px;
+    width: 50px;
+    border-radius: 25px;
+    box-shadow: 2px 2px 7px blue;
+    margin: 20px;
+}
+#links-headtxt{
+    text-align: center;
+    font-size: 16px;
+}
+
+}

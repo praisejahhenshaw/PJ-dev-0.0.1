@@ -1,0 +1,687 @@
+
+#projects{
+    margin-top: 85px;
+    text-decoration: none;
+}
+
+/*=============== HEADER ===============*/
+
+#projects-header-cont{
+    margin: 10px;
+    text-align: center;
+}
+#header-head{
+    font-size: 35px;
+    text-shadow: 1px 1px 3px cyan;
+}
+#creative{
+    color: blue;
+}
+#header-parag{
+    font-size: 15px;
+}
+/*=============== PROJECTS BUTTONS===============*/
+#project-buttons-cont{
+    border: 1px solid blue;
+    border-radius: 20px;
+    height: 35px;
+    width: auto;
+    display: flex;
+    overflow-x: scroll;
+    background-color: darkblue;
+    margin: 10px;
+    padding-top: 5px;
+}
+.project-buttons{
+    height: 25px;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    text-align: center;
+    margin-left: 10px;
+    font-size: 15px;
+    color: white;
+    border: none;
+}
+.project-buttons:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 15px;
+}
+.Buttons-clicked{
+    color: blue;
+}
+
+/*=============== MAIN PROJECTS CONTAINER===============*/
+#project-projects-cont{
+    height: 400px;
+    width: auto;
+    border: 2px solid cyan;
+    margin: 10px;
+    background-color: darkblue;
+    border-radius: 20px;
+}
+#projects-type{
+    border-radius: 10px;
+    margin: 10px;
+}
+#Projects-card-contA{
+    height: 375px;
+    width: 310;
+    border-radius: 20px;
+    
+    animation: Projects-card-scroll-cont-animation 2s ease-out  normal;
+}
+@keyframes Projects-card-scroll-cont-animation{
+    from{
+        transform: translate(380px);
+    }
+    to{
+        transform: translate(0px);
+    }
+} 
+
+#Projects-card-contB{
+    height: 375px;
+    width: 310px;
+    display: flex;
+    overflow-x: scroll;
+}
+
+/*----------- cards ------------*/
+
+.Projects-card{
+    height: 310px;
+    width: 270px;
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 3px 3px 7px cyan;
+}
+.Projects-card-img{
+    height: 180px;
+    width: 240px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 25px;
+    border-radius: 20px;
+}
+.Projects-card-details{
+    height: 30px;
+    width: auto;
+    margin-top: 10px;
+    display: flex;
+    margin-left: 10px;
+}
+.Projects-card-link{
+    height: 17px;
+    width: 40px;
+    text-align: center;
+    box-shadow: 1px 1px 3px cyan;
+    border-radius: 20px;
+    background-color: blue;
+    margin: 3px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    padding-top: 3px;
+}
+.Projects-card-nameA{
+    height:17px;
+    width: 170px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px cyan;
+    margin: 3px;
+    overflow-x: scroll;
+    text-align: center;
+    font-weight: bolder;
+}
+.cards-details-cont{
+    height: 100px;
+    width: auto;
+    padding: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+#no-post-cards{
+    height: 30px;
+    width: 170px;
+    border-radius: 20;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    color: blue;
+    font-size: 25px;
+    text-shadow: 2px 2px 5px cyan;
+    margin-top: 100px;
+    display: block;
+    
+}
+
+/*=============== FOOTER===============*/
+
+#project-footer-cont{
+    margin-bottom: 70px;
+}
+.project-footer-box{
+    height: 100px;
+    width: auto;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    background-color: navy;
+    padding: 5px;
+    margin: 10px;
+}
+.project-footer-img{
+    height: 60px;
+    width: 60px;
+    border-radius: 30px;
+    float: left;
+    margin: 5px;
+}
+.project-footer-txt{
+    height: 60px;
+    width: auto;
+}
+.project-footer-quest{
+    font-size: 15px;
+    font-weight: bolder;
+    text-shadow: 1px 1px 3px cyan;
+}
+.project-footer-state{
+    font-size: 11px;
+    font-weight: bold;
+}
+.project-footer-button{
+    height: 20px;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    margin-left: 4px;
+    float: right;
+    bottom: 3px;
+    margin: 3px;
+    border: none;
+    text-decoration: none;
+    padding: 7px;
+}
+.project-footer-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+#projects-to-services{
+    background-color: cyan;
+    color: darkblue;
+}
+#projects-to-services:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+
+
+
+/*=========================================
+            TABLET MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+
+    
+#projects{
+    margin-top: 105px;
+    text-decoration: none;
+}
+
+/*=============== HEADER ===============*/
+
+#projects-header-cont{
+    margin: 10px;
+    text-align: center;
+}
+#header-head{
+    font-size: 50px;
+    text-shadow: 1px 1px 3px cyan;
+}
+#creative{
+    color: blue;
+}
+#header-parag{
+    font-size: 25px;
+}
+/*=============== PROJECTS BUTTONS===============*/
+#project-buttons-cont{
+    border: 1px solid blue;
+    border-radius: 20px;
+    height: 55px;
+    width: auto;
+    display: flex;
+    overflow-x: auto;
+    background-color: darkblue;
+    margin: 10px;
+    padding-top: 5px;
+}
+.project-buttons{
+    height: 35px;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    text-align: center;
+    margin-left: 20px;
+    font-size: 23px;
+    color: white;
+    border: none;
+}
+.project-buttons:hover{
+    background-color: cyan;
+    color: darkblue;
+    font-size: 23px;
+}
+.Buttons-clicked{
+    color: blue;
+}
+
+/*=============== MAIN PROJECTS CONTAINER===============*/
+#project-projects-cont{
+    height: 400px;
+    width: auto;
+    border: 2px solid cyan;
+    margin: 20px;
+    background-color: darkblue;
+    border-radius: 20px;
+}
+#projects-type{
+    border-radius: 10px;
+    margin: 10px;
+}
+#Projects-card-contA{
+    height: 375px;
+    width: 310;
+    border-radius: 20px;
+    
+    animation: Projects-card-scroll-cont-animation 2s ease-out  normal;
+}
+@keyframes Projects-card-scroll-cont-animation{
+    from{
+        transform: translate(380px);
+    }
+    to{
+        transform: translate(0px);
+    }
+} 
+
+#Projects-card-contB{
+    height: 375px;
+    width: 100%;
+    display: flex;
+    overflow-x: scroll;
+}
+
+/*----------- cards ------------*/
+
+.Projects-card{
+    height: 310px;
+    width: 270px;
+    border-radius: 20px;
+    margin: 10px;
+    box-shadow: 3px 3px 7px cyan;
+}
+.Projects-card-img{
+    height: 180px;
+    width: 240px;
+    margin-left: 5px;
+    margin-right: 5px;
+    margin-top: 25px;
+    border-radius: 20px;
+}
+.Projects-card-details{
+    height: 30px;
+    width: auto;
+    margin-top: 10px;
+    display: flex;
+    margin-left: 10px;
+}
+.Projects-card-link{
+    height: 17px;
+    width: 40px;
+    text-align: center;
+    box-shadow: 1px 1px 3px cyan;
+    border-radius: 20px;
+    background-color: blue;
+    margin: 3px;
+    color: white;
+    text-decoration: none;
+    font-size: 13px;
+    padding-top: 3px;
+}
+.Projects-card-nameA{
+    height:25px;
+    width: 170px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px cyan;
+    margin: 3px;
+    overflow-x: auto;
+    text-align: center;
+    font-weight: bolder;
+}
+.cards-details-cont{
+    height: 100px;
+    width: auto;
+    padding: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+#no-post-cards{
+    height: 30px;
+    width: 170px;
+    border-radius: 20;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    color: blue;
+    font-size: 25px;
+    text-shadow: 2px 2px 5px cyan;
+    margin-top: 100px;
+    display: block;
+    
+}
+
+/*=============== FOOTER===============*/
+
+#project-footer-cont{
+    margin-bottom: 70px;
+    margin-top: 20px;
+}
+.project-footer-box{
+    height: 150px;
+    width: auto;
+    border: 2px solid cyan;
+    border-radius: 15px;
+    background-color: navy;
+    padding: 10px;
+    margin: 10px;
+}
+.project-footer-img{
+    height: 100px;
+    width: 100px;
+    border-radius: 30px;
+    float: left;
+    margin: 5px;
+}
+.project-footer-txt{
+    height: 100px;
+    width: auto;
+}
+.project-footer-quest{
+    font-size: 30px;
+    font-weight: bolder;
+    text-shadow: 1px 1px 3px cyan;
+}
+.project-footer-state{
+    font-size: 20px;
+    font-weight: bold;
+}
+.project-footer-button{
+    height: 35px;
+    width: auto;
+    border-radius: 15px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    margin-left: 4px;
+    float: right;
+    bottom: 3px;
+    margin: 6px;
+    border: none;
+    text-decoration: none;
+    padding: 7px;
+    font-size: 25px;
+}
+.project-footer-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+#projects-to-services{
+    background-color: cyan;
+    color: darkblue;
+}
+#projects-to-services:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+
+}
+
+
+
+
+
+/*=========================================
+            LAPTOPS MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+
+#projects{
+    margin-top: 130px;
+    text-decoration: none;
+}
+
+/*=============== HEADER ===============*/
+
+#projects-header-cont{
+    margin: 30px;
+    text-align: center;
+}
+#header-head{
+    font-size: 50px;
+    text-shadow: 1px 1px 3px cyan;
+}
+#creative{
+    color: blue;
+}
+#header-parag{
+    font-size: 25px;
+}
+/*=============== PROJECTS BUTTONS===============*/
+#project-buttons-cont{
+    border: 2px solid cyan;
+    border-radius: 30px;
+    height: 60px;
+    width: auto;
+    display: flex;
+    overflow: auto;
+    background-color: darkblue;
+    margin: 30px;
+    padding-top: 10px;
+}
+.project-buttons{
+    height: 40px;
+    width: 150px;
+    border-radius: 35px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    text-align: center;
+    margin-left: 70px;
+    font-size: 18px;
+    color: white;
+    border: none;
+}
+.project-buttons:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+.Buttons-clicked{
+    color: blue;
+}
+
+/*=============== MAIN PROJECTS CONTAINER===============*/
+#project-projects-cont{
+    height: 550px;
+    width: 100%;
+    border: 2px solid cyan;
+    margin: 10px;
+    background-color: darkblue;
+    border-radius: 40px;
+}
+#projects-type{
+    border-radius: 10px;
+    margin: 10px;
+}
+#Projects-card-contA{
+    height: 550px;
+    width: 100%;
+    border-radius: 30px;
+    
+    animation: Projects-card-scroll-cont-animation 2s ease-out  normal;
+}
+@keyframes Projects-card-scroll-cont-animation{
+    from{
+        transform: translate(380px);
+    }
+    to{
+        transform: translate(0px);
+    }
+} 
+
+#Projects-card-contB{
+    height: 550px;
+    width: 100%;
+    display: flex;
+    overflow-x: scroll;
+}
+
+/*----------- cards ------------*/
+
+.Projects-card{
+    height: 450px;
+    width: 350px;
+    border-radius: 40px;
+    margin: 30px;
+    box-shadow: 3px 3px 7px cyan;
+}
+.Projects-card-img{
+    height: 300px;
+    width: 340px;
+    margin-left: 5px;
+    margin-right: 10px;
+    margin-top: 10px;
+    border-radius: 40px;
+}
+.Projects-card-cont{
+    height: auto;
+    width: auto;
+    margin-top: 5px;
+    display: flex;
+    margin-left: 10px;
+}
+.Projects-card-link{
+    height: 25px;
+    width: 60px;
+    text-align: center;
+    box-shadow: 1px 1px 3px cyan;
+    border-radius: 20px;
+    background-color: blue;
+    margin: 5px;
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+    padding-top: 3px;
+}
+.Projects-card-nameA{
+    height:26px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 3px cyan;
+    margin: 3px;
+    overflow-x: auto;
+    text-align: center;
+    font-weight: bolder;
+}
+.cards-details{
+    height: 100px;
+    width: auto;
+    padding: 5px;
+    font-size: 13px;
+    text-align: center;
+}
+#no-post-cards{
+    height: 30px;
+    width: 250px;
+    border-radius: 20;
+    box-shadow: 2px 2px 5px cyan;
+    text-align: center;
+    color: blue;
+    font-size: 25px;
+    text-shadow: 2px 2px 5px cyan;
+    margin-top: 100px;
+    display: block;
+    
+}
+
+/*=============== FOOTER===============*/
+
+#project-footer-cont{
+    margin-bottom: 100px;
+}
+.project-footer-box{
+    height: 150px;
+    width: auto;
+    border: 2px solid cyan;
+    border-radius: 20px;
+    background-color: navy;
+    padding: 10px;
+    margin: 50px;
+    padding-right: 500px;
+}
+.project-footer-img{
+    height: 100px;
+    width: 100px;
+    border-radius: 40px;
+    float: left;
+    margin: 25px;
+}
+.project-footer-txt{
+    height: 100px;
+    width: auto;
+}
+.project-footer-quest{
+    font-size: 30px;
+    font-weight: bolder;
+    text-shadow: 1px 1px 3px cyan;
+}
+.project-footer-state{
+    font-size: 20px;
+    font-weight: bold;
+}
+.project-footer-button{
+    height: 50px;
+    width: auto;
+    border-radius: 30px;
+    box-shadow: 2px 2px 5px cyan;
+    background-color: darkblue;
+    color: white;
+    text-align: center;
+    font-size: 40px;
+    margin-left: auto;
+    float: right;
+    bottom: 10px;
+    margin: auto;
+    border: none;
+    text-decoration: none;
+    padding: 10px;
+}
+.project-footer-button:hover{
+    background-color: cyan;
+    color: darkblue;
+}
+#projects-to-services{
+    background-color: cyan;
+    color: darkblue;
+}
+#projects-to-services:hover{
+    background-color: blue;
+    color: lightcyan;
+}
+
+}

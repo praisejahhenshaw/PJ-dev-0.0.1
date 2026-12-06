@@ -1,0 +1,203 @@
+
+body{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    background-color: darkblue;
+    background-image: url("../ASSETS/Background_image.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 100vh; 
+    background-attachment: fixed;
+    color: lightcyan;
+}
+#cancel{
+    border: none;
+    border-radius: 16px;
+    box-shadow: 1px 1px 3px blue;
+    background-color: cyan;
+    color: red;
+    margin: 10px;
+    float: right;
+    font-weight: bold;;
+}
+#pjlogo{
+    height: 150px;
+    width: 150px;
+    margin: 50px;
+    margin-left: 30%;
+    border-radius: 100px;
+    box-shadow: 10px 10px 30px cyan;
+}
+h1{
+    color: white;
+    text-align: center;
+    text-shadow: 5px 5px 10px cyan;
+}
+span{
+    color: blue;
+    text-shadow: 1px 1px 3px cyan;
+}
+footer{
+    display: flex;
+    border: 2px solid blue;
+    border-radius: 20px;
+    background-color: darkblue;
+}
+#handshake{
+    height: 70px;
+    width: 70px;
+    margin: 15px;
+    border-radius: 25px;
+}
+p{
+    height: 20px;
+    width: 150px;
+    margin: 10px;
+    padding-top: 15px;
+    text-shadow: 1px 1px 3px cyan;
+}
+
+
+
+/*=========================================
+            TABLET MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1080px){
+
+#cancel{
+    border: none;
+    border-radius: 16px;
+    box-shadow: 1px 1px 3px blue;
+    background-color: cyan;
+    color: red;
+    margin: 10px;
+    float: right;
+    font-weight: bold;;
+    font-size: larger;
+}
+#pjlogo{
+    height: 250px;
+    width: 250px;
+    margin: 50px;
+    margin-left: 38%;
+    border-radius: 50%;
+    box-shadow: 10px 10px 30px cyan;
+}
+h1{
+    color: white;
+    text-align: center;
+    text-shadow: 5px 5px 10px cyan;
+    font-size: xx-large;
+}
+span{
+    color: blue;
+    text-shadow: 1px 1px 3px cyan;
+}
+ul{
+    margin-left: 10%;
+}
+li{
+    font-size: larger;
+}
+footer{
+    display: flex;
+    border: 2px solid blue;
+    border-radius: 20px;
+    background-color: darkblue;
+    font-size: 25px;
+
+
+}
+#handshake{
+    height: 100px;
+    width: 100px;
+    margin: 15px;
+    border-radius: 25px;
+}
+p{
+    height: 50px;
+    width: 250px;
+    margin: 10px;
+    padding-top: 15px;
+    text-shadow: 1px 1px 3px cyan;
+}
+
+}
+
+
+
+
+/*=========================================
+            TABLET MEDIA CSS
+=========================================*/
+@media screen and (min-width: 1920px){
+
+#cancel{
+    border: none;
+    border-radius: 16px;
+    box-shadow: 1px 1px 3px blue;
+    background-color: cyan;
+    color: red;
+    margin: 10px;
+    float: right;
+    font-weight: bold;
+    font-size: larger;
+    border: 5px solid blue;
+}
+body{
+    padding: 10%;
+}
+#pjlogo{
+    height: 250px;
+    width: 250px;
+    margin: 50px;
+    margin-left: 42%;
+    border-radius: 50%;
+    box-shadow: 10px 10px 30px cyan;
+}
+h1{
+    color: white;
+    text-align: center;
+    text-shadow: 5px 5px 10px cyan;
+    font-size: 70px;
+}
+span{
+    color: blue;
+    text-shadow: 1px 1px 3px cyan;
+}
+ul{
+    width: 67%;
+    height: 40%;
+    border: 3px solid cyan;
+    border-radius: 50px;
+    padding: 5%;
+    margin-left: 15%;
+}
+li{
+    font-size: xx-large;
+    margin: 1%;
+}
+footer{
+    display: flex;
+    border: 2px solid blue;
+    border-radius: 20px;
+    background-color: darkblue;
+    font-size: 25px;
+
+
+}
+#handshake{
+    height: 100px;
+    width: 100px;
+    margin: 15px;
+    border-radius: 25px;
+}
+p{
+    height: 50px;
+    width: 250px;
+    margin: 10px;
+    padding-top: 15px;
+    text-shadow: 1px 1px 3px cyan;
+}
+
+}
